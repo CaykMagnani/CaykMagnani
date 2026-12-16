@@ -23,6 +23,13 @@ Limite do Roblox: 20.000 triângulos por MeshPart, então elas ficam bem abaixo.
 3. Se a textura não vier junto, faça upload de `sword_palette.png` (Asset Manager) e coloque o ID em `MeshPart.TextureID`.
 4. Para virar uma ferramenta: crie um `Tool`, coloque o MeshPart dentro e renomeie-o para `Handle`. Depois ajuste `Tool.Grip` se quiser mudar o ângulo da empunhadura.
 
+**Atalho:** depois de importar os 5 `.fbx`, abra **View → Command Bar**, cole o conteúdo de `make_tools.lua` e aperte Enter. Ele faz o seguinte para cada espada:
+- cria um `Tool` em `StarterPack` com o MeshPart como `Handle`;
+- ajusta o `Grip` para o cabo ficar na mão;
+- adiciona luz nas espadas de gelo, cósmica e corrompida.
+
+Dá para desfazer com Ctrl+Z.
+
 Dica de brilho: para as runas verdes ou o cristal de gelo brilharem, adicione um `PointLight` ou `ParticleEmitter` dentro do Handle.
 
 ## Regerar / editar
